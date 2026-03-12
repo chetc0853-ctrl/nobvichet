@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHP Data Types</title>
+
+<style>
+body{
+    background: linear-gradient(135deg, #f4f6f9, #e3f2fd);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+h1{
+    background: #0d6efd;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+h2{
+    color: #198754;
+    margin-top: 10px;
+}
+
+h3{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+ol{
+    margin-left: 20px;
+}
+
+ul{
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+li{
+    margin-bottom: 5px;
+}
+
+/* Make code look better */
+ul ul{
+    background: #f8f9fa;
+    padding: 10px;
+    border-left: 4px solid #0d6efd;
+    border-radius: 5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>1.តើ Data type នៅក្នុង PHP ជាអ្វីមានអ្វីខ្លះ?</h1>
+    <h1>Data Type គឺជា ប្រភេទទិន្នន័យ ដែលប្រាប់កុំព្យូទ័រថា អថេរ (variable) ឬតម្លៃមួយអាចផ្ទុកប្រភេទអ្វីបាន។</h1>
+<h2>=>នៅក្នុង PHP មាន Data Type សំខាន់ៗជា៣ក្រុមធំៗនិង៨ក្រុមតូចៗដូចជាៈ</h2>
+
+<h3>
+<br><ol>
+<li>ក្រុមទី១ៈ Scalar Data Types</li>
+<ul>
+<li>Integer – លេខគត់</li>
+<li>Float (Double) – លេខទសភាគ</li>
+<li>String – អក្សរ ឬពាក្យ</li>
+<li>Boolean – តម្លៃពិត ឬ មិនពិត</li>
+</ul>
+
+<li>ក្រុមទី២ៈ Compound Data Types</li>
+<ul>
+<li>Array – ផ្ទុកទិន្នន័យច្រើន</li>
+<li>Object – ប្រើជាមួយ Class</li>
+</ul>
+
+<li>ក្រុមទី៣ៈ Special Data Types</li>
+<ul>
+<li>NULL – មិនមានតម្លៃ</li>
+<li>Resource – ប្រើសម្រាប់ resource ពិសេសៗ (file, database connection)</li>
+</ul>
+
+</ol>
+</h3>
+
+<h1>2.ចូរបង្ហាញពី Syntac និងឧទាហរណ៏ពីការប្រើប្រាស់ពី Data Type នីមួយៗ?</h1>
+<h2>=>Syntax និងឧទាហរណ៍ នៃ Data Type នីមួយៗក្នុង PHP មានដូចជាៈ</h2>
+
+<h3>
+<br><ol>
+
+<li>Integer (លេខគត់)</li>
+<ul>
+<li>Syntax</li>
+<ul>$variable = number;</ul>
+<li>Example</li>
+<ul>$age = 20; <br> $intNumber = (int)$number;echo $intNumber;</ul>
+</ul>
+
+<li>Float (Double) – លេខទសភាគ</li>
+<ul>
+<li>Syntax</li>
+<ul>$variable = number.decimal;</ul>
+<li>Example</li>
+<ul>$price = 12.5; <br> echo number_format((float)$number, 2);;</ul>
+</ul>
+
+<li>String (អក្សរ / ពាក្យ)</li>
+<ul>
+<li>Syntax</li>
+<ul>$variable = "text";</ul>
+<li>Example</li>
+<ul>$name = "Sok Dara"; <br> echo $name;</ul>
+</ul>
+
+<li>Boolean – តម្លៃពិត ឬ មិនពិត</li>
+<ul>
+<li>Syntax</li>
+<ul>$variable = true | false;</ul>
+<li>Example</li>
+<ul>
+$isLogin = true;<br>
+if ($isLogin) <br>
+echo "User បាន Login";
+</ul>
+</ul>
+
+<li>Array – ផ្ទុកទិន្នន័យច្រើន</li>
+<ul>
+<li>Syntax</li>
+<ul>$variable = array(value1, value2);</ul>
+<li>Example</li>
+<ul>$colors = ["Red", "Green", "Blue"]; <br> echo $colors[0];</ul>
+</ul>
+
+<li>Object – ប្រើជាមួយ Class</li>
+<ul>
+<li>Syntax</li>
+<ul>class ClassName <br> public $property;</ul>
+<li>Example</li>
+<ul>
+class Student { <br> public $name; <br>}<br>
+$stu = new Student(); <br>
+$stu->name = "Dara"; <br>
+echo $stu->name;
+</ul>
+</ul>
+
+<li>NULL (គ្មានតម្លៃ)</li>
+<ul>
+<li>Syntax</li>
+<ul>$variable = null;</ul>
+<li>Example</li>
+<ul>
+$data = null;<br>
+if ($data === null) { <br>
+echo "មិនមានទិន្នន័យ"; <br>}
+</ul>
+</ul>
+
+<li>Resource – ប្រើសម្រាប់ resource ពិសេសៗ</li>
+<ul>
+<li>Syntax</li>
+<ul>$variable = function();</ul>
+<li>Example</li>
+<ul>$file = fopen("test.txt", "r");</ul>
+</ul>
+
+</ol>
+</h3>
+
+</body>
+</html>
